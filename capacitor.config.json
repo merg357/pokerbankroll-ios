@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.pokerbankroll",
+  "appName": "Poker Bankroll Log",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
